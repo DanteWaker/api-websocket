@@ -1,0 +1,6 @@
+@WebSocket___SignalR_HostAddress = http://localhost:5179
+
+GET {{WebSocket___SignalR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

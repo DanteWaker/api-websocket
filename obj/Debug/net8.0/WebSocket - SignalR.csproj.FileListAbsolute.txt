@@ -1,0 +1,37 @@
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\appsettings.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.staticwebassets.endpoints.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.exe
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.deps.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.runtimeconfig.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\WebSocket - SignalR.pdb
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.csproj.AssemblyReference.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.AssemblyInfoInputs.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.AssemblyInfo.cs
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.csproj.CoreCompileInputs.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\scopedcss\bundle\WebSocket - SignalR.styles.css
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocke.8900961F.Up2Date
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\refint\WebSocket - SignalR.dll
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.pdb
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\WebSocket - SignalR.genruntimeconfig.cache
+C:\Users\Denner\source\repos\WebSocket\WebSocket - SignalR\obj\Debug\net8.0\ref\WebSocket - SignalR.dll
